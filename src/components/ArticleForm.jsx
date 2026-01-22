@@ -4,7 +4,7 @@ import { createArticle, updateArticle, getCategories } from "../services/article
 export default function ArticleForm({ article, onDone }) {
     const [form, setForm] = useState(article || { name: "", category: "", price: "", description: "", image: "" });
     const [categories, setCategories] = useState([]);
-    const [errors, setErrors] = useState({}); // track validation errors
+    const [errors, setErrors] = useState({});
 
     useEffect(() => {
         getCategories().then(setCategories);

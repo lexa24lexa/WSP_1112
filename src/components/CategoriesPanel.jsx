@@ -45,7 +45,6 @@ export default function CategoriesPanel() {
                 </ul>
             </div>
 
-            {/* Right Panel - DetailsPanel */}
             <div className="right-panel">
                 {selectedItem || mode === "create" ? (
                     <DetailsPanel item={selectedItem} mode={mode} type="category" onDone={handleDone} />
