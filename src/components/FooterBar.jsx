@@ -4,7 +4,7 @@ export default function FooterBar() {
     return (
         <div className="footer-bar">
             <h2>FooterBar</h2>
-            <img src={footerImg} alt="footer backgroun" style={{ height: 80 }} />
+            <img src={footerImg} alt="footer background" style={{ height: 80 }} />
         </div>
     );
 }
